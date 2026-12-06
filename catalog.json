@@ -1,5 +1,15 @@
 {
   "store_name": "Dany's Homebrew Games Appstore",
   "catalog_version": 1,
-  "games": []
+  "games": [
+    {
+      "id": "chess-nx",
+      "name": "Chess NX",
+      "description": "A chess game for Nintendo Switch.",
+      "version": "1.0.0",
+      "author": "Dany_BOMB",
+      "icon": "covers/ChessNX.png",
+      "download_url": "INSERISCI_QUI_URL_NRO"
+    }
+  ]
 }
