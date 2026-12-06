@@ -1,2 +1,2 @@
 # Dany-s-Homebrew-Games-AppStore
-An appstore for my homebrew games! 
+Official game catalog for Dany's Homebrew Games Appstore
