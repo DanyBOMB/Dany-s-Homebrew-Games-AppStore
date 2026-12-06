@@ -6,10 +6,10 @@
       "id": "chess-nx",
       "name": "Chess NX",
       "description": "A chess game for Nintendo Switch.",
-      "version": "1.0.0",
+      "version": "2.0",
       "author": "Dany_BOMB",
       "icon": "covers/ChessNX.png",
-      "download_url": "INSERISCI_QUI_URL_NRO"
+      "download_url": "https://github.com/DanyBOMB/Chess-NX/releases/download/v2/chess-nx.nro"
     }
   ]
 }
